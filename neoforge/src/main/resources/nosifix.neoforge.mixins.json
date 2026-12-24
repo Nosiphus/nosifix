@@ -2,6 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "com.nosiphus.nosifix.mixin",
+  "plugin": "com.nosiphus.nosifix.mixin.NosiFixNeoForgePlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "wthit.EnergyCapabilityProviderMixin",

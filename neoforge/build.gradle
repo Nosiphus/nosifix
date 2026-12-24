@@ -10,10 +10,10 @@ dependencies {
 
     runtimeOnly "lol.bai:badpackets:neo-${badpackets_version}"
     runtimeOnly "curse.maven:catalogue-459701:6926815"
-    runtimeOnly "curse.maven:chisels-bits-231095:7405270"
-    runtimeOnly "curse.maven:nosiphus-furniture-mod-593876:8869207"
+    runtimeOnly "curse.maven:chisels-bits-231095:10354853"
+    runtimeOnly "curse.maven:nosiphus-furniture-mod-593876:10569395"
     runtimeOnly "mcp.mobius.waila:wthit:neo-${wthit_version}"
-    runtimeOnly "curse.maven:yogmod-372408:8613131"
+    runtimeOnly "curse.maven:yogmod-372408:8996508"
 }
 
 neoForge {
